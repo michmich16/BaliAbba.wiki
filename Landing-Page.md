@@ -5,10 +5,10 @@ Dependencies: fetch product data from database (https://dummyjson.com/products),
 Dependencies: fetch categories from database (https://dummyjson.com/products/categories), format to readable format and send data to receivedCategoryData.
 
 ## receivedCategoryData
-Dependencies: check the received data from database. If error found, send to errorSystem.
+Dependencies: check the received data from database. If error format, send to errorSystem.
 
 ## receivedProductData
-Dependencies: check the received data from database. If error found, send to errorSystem.
+Dependencies: check the received data from database. If error format, send to errorSystem.
 
 ## loadingCheck
 Dependencies: keep loading page on screen until the fetched data formatted successfully.
