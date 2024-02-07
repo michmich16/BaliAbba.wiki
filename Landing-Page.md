@@ -1,5 +1,4 @@
-## fetchData
-***
+### fetchData
 fetch data from database
 
 ## receivedData
