@@ -1,16 +1,19 @@
 ## fetchProductData
-fetch product data from database.
+Dependencies: fetch product data from database, format to readable format and send data to receivedProductData.
 
 ## fetchCategoryData
-fetch categories from database.
+Dependencies: fetch categories from database, format to readable format and send data to receivedCategoryData.
 
-## checkReceivedData
-check the received data from database and format to readable format.
+## receivedCategoryData
+Dependencies: check the received data from database.
+
+## receivedProductData
+Dependencies: check the received data from database.
 
 ## loadingCheck
-keep loading page on screen until the fetched data formatted successfully.
+Dependencies: keep loading page on screen until the fetched data formatted successfully.
 if not, redirect to error page.
 
 ## errorSystem
-display error log on error page.
+Dependencies: display error log on error page.
 
