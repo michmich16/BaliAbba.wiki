@@ -1,5 +1,5 @@
 ## createLoadingScreen
-Dependencies: create domelement for graphics and texts
+Dependencies: create domelement
 
 ## fetchProductData
 Dependencies: API url
