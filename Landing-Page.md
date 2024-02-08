@@ -1,5 +1,5 @@
 ## createLoadingScreen
-Dependencies: create domelement
+create domelement loading graphics while fetching data.
 
 ## removeLoadingScreen
 Dependencies: data
