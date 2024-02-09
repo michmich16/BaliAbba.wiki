@@ -25,4 +25,7 @@ check the received data from database. If error format, send to errorSystem.
 ## errorSystem
 display error from console.log on error page.
 
+## createCategoryMenu
+Dependencies: data.
+
 
